@@ -1,16 +1,27 @@
-# React + Vite
+# local-vault
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A lightweight, local-first password and credential manager built with **React**, **Vite**, and **Tailwind CSS**, featuring bilingual (**English / Spanish**) support.
 
-Currently, two official plugins are available:
+Designed to help developers keep test logins, environment secrets, API keys, and dev credentials organized safely on their local machine without relying on external cloud services.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- **Local-First & Encrypted:** Stores credentials locally in your browser using Web Crypto encryption—nothing is sent to external servers.
+- **Fast & Clean UI:** Quickly search, filter, and copy credentials with one click.
+- **Bilingual Support:** Instant toggle between English and Spanish interfaces.
+- **Zero Backend Setup:** Runs completely client-side.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- [React](https://react.dev/)
+- [Vite](https://vitejs.dev/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- Web Crypto API
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+1. **Clone the repository:**
+   ```bash
+   git clone <repository-url>
+   cd local-vault
+
